@@ -3,49 +3,173 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Mike Perac — product-minded AI and desktop developer building practical, privacy-first software." />
-  <title>Mike Perac — AI & Desktop Developer</title>
+  <meta name="description" content="Mike Perac — independent developer building thoughtful AI, privacy-first desktop, and education software." />
+  <title>Mike Perac — Independent Developer</title>
   <style>
-    :root{--ink:#171812;--paper:#f4f1e8;--lime:#b9f34a;--violet:#7c63ff;--blue:#66c7f2;--line:rgba(23,24,18,.16)}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)}
-    a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 28px}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-    .brand{font-weight:900;font-size:19px}.brand span{color:var(--violet)}.links{display:flex;gap:26px;font-size:14px;font-weight:700}.links a:hover{opacity:.55}
-    .hero{min-height:590px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:50px;padding:76px 0}.eyebrow{display:inline-flex;border:1px solid var(--ink);border-radius:999px;padding:8px 13px;text-transform:uppercase;font-size:12px;font-weight:900;letter-spacing:.12em;background:var(--lime)}
-    h1{font-size:clamp(64px,8vw,112px);line-height:.86;letter-spacing:-.075em;margin:28px 0}h1 em{font-style:normal;color:var(--violet)}.intro{max-width:650px;font-size:21px;line-height:1.55;color:#55584d}.actions{display:flex;gap:12px;margin-top:32px}.button{padding:15px 20px;border:1.5px solid var(--ink);border-radius:10px;font-weight:850;box-shadow:4px 4px 0 var(--ink)}.button.primary{background:var(--lime)}.button:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
-    .portrait{aspect-ratio:4/5;border:2px solid var(--ink);border-radius:24px;box-shadow:14px 14px 0 var(--violet);background:linear-gradient(145deg,#aee6f7 0 45%,#7c63ff 45% 46%,#d9cfff 46%);display:grid;place-items:center;overflow:hidden}.portrait-mark{width:56%;aspect-ratio:1;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--lime);font-size:72px;font-weight:950;transform:rotate(-7deg)}
-    section{padding:90px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.kicker{text-transform:uppercase;font-size:12px;letter-spacing:.16em;font-weight:900;color:#666}.section-head h2{font-size:54px;line-height:1;margin:10px 0 0;letter-spacing:-.055em}.section-note{max-width:420px;color:#666;line-height:1.5}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}.card{border:1.5px solid var(--ink);border-radius:16px;padding:26px;background:#fbfaf5;box-shadow:5px 5px 0 var(--ink);min-height:290px;display:flex;flex-direction:column}.card.featured{grid-column:span 7}.card.secondary{grid-column:span 5}.card.third{grid-column:span 4}.tag-row{display:flex;flex-wrap:wrap;gap:7px}.tag{font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.07em;border:1px solid var(--line);border-radius:999px;padding:7px 9px;background:white}.card h3{font-size:31px;letter-spacing:-.04em;margin:28px 0 10px}.card p{color:#5d6055;line-height:1.55;flex:1}.card-link{font-size:14px;font-weight:900;text-decoration:underline;text-underline-offset:5px}.card:nth-child(2){background:#e8e2ff}.card:nth-child(3){background:#dcf4dc}.card:nth-child(4){background:#dcedfa}.card:nth-child(5){background:#fff0ce}.card:nth-child(6){background:#efebdc}.more-grid .card{min-height:270px}.more-grid .card h3{font-size:27px;margin-top:24px}.more-grid .card:nth-child(3n+1){background:#e4e6ff}.more-grid .card:nth-child(3n+2){background:#e3f2e0}.more-grid .card:nth-child(3n){background:#fff0d6}
-    .about{display:grid;grid-template-columns:.75fr 1.25fr;gap:80px}.about h2{font-size:58px;letter-spacing:-.06em;line-height:1;margin:0}.about-copy{font-size:22px;line-height:1.55}.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}.principle{border-top:2px solid var(--ink);padding-top:14px}.principle b{display:block;margin-bottom:6px}.principle span{font-size:14px;color:#666}
-    footer{border-top:1px solid var(--line);padding:36px 0}.foot{display:flex;justify-content:space-between;font-size:14px}.foot-links{display:flex;gap:20px;font-weight:800}
-    @media(max-width:900px){.hero{grid-template-columns:1fr;padding:55px 0}.portrait{max-width:420px}.card.featured,.card.secondary,.card.third{grid-column:span 12}.about{grid-template-columns:1fr;gap:28px}.principles{grid-template-columns:1fr}.links{display:none}.section-head h2,.about h2{font-size:42px}.section-head{display:block}.section-note{margin-top:16px}}
+    :root {
+      --ink: #171811; --paper: #f4f1e8; --paper-2: #ebe7da; --lime: #b8ee67;
+      --violet: #7357ff; --blue: #87cde5; --pink: #eca4bd; --line: rgba(23,24,17,.15);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1180px, calc(100% - 48px)); margin: auto; }
+    .nav { height: 78px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    .brand { font-size: 18px; font-weight: 900; letter-spacing: -.02em; }
+    .brand i { color: var(--violet); font-style: normal; }
+    .links { display: flex; align-items: center; gap: 24px; font-size: 13px; font-weight: 800; }
+    .links a { transition: opacity .2s; }
+    .links a:hover { opacity: .52; }
+    .nav-cta { border: 1px solid var(--ink); border-radius: 999px; padding: 10px 14px; }
+
+    .hero { min-height: 620px; display: grid; grid-template-columns: 1.32fr .68fr; gap: 64px; align-items: center; padding: 72px 0 82px; }
+    .eyebrow { display: inline-flex; gap: 8px; align-items: center; border: 1px solid var(--ink); border-radius: 999px; padding: 8px 12px; font-size: 11px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--lime); border: 1px solid var(--ink); }
+    h1 { max-width: 760px; margin: 24px 0 22px; font-size: clamp(68px, 9vw, 118px); line-height: .84; letter-spacing: -.078em; }
+    h1 em { color: var(--violet); font-style: normal; }
+    .intro { max-width: 670px; margin: 0; font-size: clamp(18px, 2vw, 23px); line-height: 1.5; color: rgba(23,24,17,.72); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .button { display: inline-flex; align-items: center; gap: 10px; border: 1.5px solid var(--ink); border-radius: 999px; padding: 14px 18px; font-size: 14px; font-weight: 900; }
+    .button.primary { background: var(--lime); box-shadow: 5px 5px 0 var(--ink); }
+    .button.secondary { background: transparent; }
+
+    .portrait { min-height: 430px; position: relative; overflow: hidden; border: 2px solid var(--ink); border-radius: 26px; background: var(--violet); box-shadow: 13px 13px 0 var(--lime); }
+    .portrait::before { content: ""; position: absolute; width: 210px; height: 210px; border-radius: 50%; background: var(--blue); left: -42px; top: -38px; border: 2px solid var(--ink); }
+    .portrait::after { content: "BUILD.\A LEARN.\A IMPROVE."; white-space: pre; position: absolute; left: 24px; bottom: 24px; color: white; font-size: clamp(38px, 5vw, 58px); line-height: .86; letter-spacing: -.06em; font-weight: 950; }
+    .orbit { position: absolute; right: 22px; top: 24px; width: 105px; height: 105px; border: 2px solid var(--ink); border-radius: 50%; background: var(--pink); display: grid; place-items: center; text-align: center; font-size: 12px; line-height: 1.15; font-weight: 900; transform: rotate(7deg); }
+
+    section { padding: 92px 0; border-top: 1px solid var(--line); }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 38px; }
+    .kicker { display: block; margin-bottom: 12px; font-size: 11px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; }
+    h2 { max-width: 710px; margin: 0; font-size: clamp(43px, 6vw, 72px); line-height: .96; letter-spacing: -.065em; }
+    .section-note { max-width: 330px; margin: 0 0 4px; font-size: 15px; line-height: 1.55; color: rgba(23,24,17,.62); }
+
+    .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 18px; }
+    .card { grid-column: span 4; position: relative; min-height: 310px; display: flex; flex-direction: column; justify-content: space-between; border: 1.5px solid var(--ink); border-radius: 18px; padding: 24px; background: rgba(255,255,255,.25); transition: transform .25s, box-shadow .25s, background .25s; }
+    .card:hover { transform: translate(-3px,-3px); box-shadow: 8px 8px 0 var(--ink); background: white; }
+    .card.featured { grid-column: span 8; min-height: 390px; background: var(--blue); }
+    .card.lime { background: var(--lime); }
+    .card.pink { background: var(--pink); }
+    .card.dark { background: var(--ink); color: var(--paper); }
+    .card.dark .card-copy, .card.dark .number { color: rgba(244,241,232,.68); }
+    .card.dark .tag { border-color: rgba(244,241,232,.7); }
+    .number { align-self: flex-end; color: rgba(23,24,17,.48); font-size: 12px; font-weight: 900; }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag { border: 1px solid var(--ink); border-radius: 999px; padding: 6px 8px; font-size: 10px; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; }
+    .card h3 { max-width: 620px; margin: 24px 0 10px; font-size: clamp(29px, 4vw, 46px); line-height: 1; letter-spacing: -.045em; }
+    .card.featured h3 { font-size: clamp(38px, 5vw, 58px); }
+    .card-copy { max-width: 620px; margin: 0; font-size: 15px; line-height: 1.55; color: rgba(23,24,17,.68); }
+    .card-link { display: inline-flex; margin-top: 18px; font-size: 13px; font-weight: 900; border-bottom: 1px solid currentColor; }
+
+    .stats { display: grid; grid-template-columns: repeat(4,1fr); border: 1.5px solid var(--ink); border-radius: 18px; overflow: hidden; }
+    .stat { min-height: 150px; display: flex; flex-direction: column; justify-content: space-between; padding: 20px; border-right: 1px solid var(--ink); }
+    .stat:last-child { border-right: 0; }
+    .stat strong { font-size: clamp(42px,6vw,64px); line-height: 1; letter-spacing: -.06em; }
+    .stat span { font-size: 12px; line-height: 1.35; font-weight: 800; }
+
+    .about { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; }
+    .about h2 { font-size: clamp(46px,6vw,72px); }
+    .principles { display: grid; grid-template-columns: repeat(2,1fr); gap: 12px; }
+    .principle { border-top: 1.5px solid var(--ink); padding: 16px 8px 12px 0; }
+    .principle strong { display: block; margin-bottom: 8px; font-size: 18px; }
+    .principle p { margin: 0; color: rgba(23,24,17,.66); font-size: 14px; line-height: 1.55; }
+
+    .contact { padding: 70px 0; background: var(--violet); color: white; border: 0; }
+    .contact-inner { display: flex; justify-content: space-between; align-items: end; gap: 30px; }
+    .contact h2 { max-width: 790px; }
+    .contact h2 em { color: var(--lime); font-style: normal; }
+    .contact .button { background: var(--lime); color: var(--ink); border-color: var(--ink); flex: 0 0 auto; }
+    footer { padding: 30px 0; border-top: 1px solid var(--line); }
+    .foot { display: flex; justify-content: space-between; gap: 20px; font-size: 13px; font-weight: 800; }
+
+    @media (max-width: 900px) {
+      .wrap { width: min(100% - 32px, 1180px); }
+      .links a:not(.nav-cta) { display: none; }
+      .hero { grid-template-columns: 1fr; gap: 42px; padding: 52px 0 64px; }
+      .portrait { min-height: 360px; }
+      .section-head, .contact-inner { align-items: start; flex-direction: column; }
+      .card, .card.featured { grid-column: span 12; }
+      .stats { grid-template-columns: repeat(2,1fr); }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid var(--ink); }
+      .about { grid-template-columns: 1fr; gap: 38px; }
+    }
+    @media (max-width: 520px) {
+      .nav { height: 68px; }
+      h1 { font-size: 62px; }
+      section { padding: 68px 0; }
+      .principles { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .foot { flex-direction: column; }
+    }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <nav class="nav" aria-label="Main navigation"><a class="brand" href="#top">MIKE PERAC<span>.</span></a><div class="links"><a href="#work">Selected work</a><a href="#more-work">More projects</a><a href="#approach">Approach</a><a href="https://github.com/mikeperac-cyber" target="_blank" rel="noopener">GitHub ↗</a></div></nav>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top">MIKE PERAC<i>.</i></a>
+      <div class="links"><a href="#work">Work</a><a href="#about">About</a><a class="nav-cta" href="https://github.com/mikeperac-cyber" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </nav>
+
     <main id="top">
-      <header class="hero"><div><span class="eyebrow">Builder · AI · Desktop · Education</span><h1>Making useful<br><em>things.</em></h1><p class="intro">I build thoughtful software at the intersection of AI, local-first privacy, education, and desktop productivity—turning complex problems into clear, working products.</p><div class="actions"><a class="button primary" href="#work">Explore my work</a><a class="button" href="https://github.com/mikeperac-cyber" target="_blank" rel="noopener">GitHub profile ↗</a></div></div><div class="portrait" aria-label="Mike Perac monogram"><div class="portrait-mark">MP</div></div></header>
-      <section id="work"><div class="section-head"><div><span class="kicker">01 / Selected work</span><h2>Built to solve real problems.</h2></div><p class="section-note">A few representative projects spanning careful AI automation, adaptive learning, and private desktop software.</p></div><div class="grid">
-        <article class="card featured"><div class="tag-row"><span class="tag">AI</span><span class="tag">Windows</span><span class="tag">Rust</span></div><h3>DeskFlow AI</h3><p>A keyboard-first Windows workflow copilot with bounded UI automation, structured action plans, local credential storage, and human confirmation before execution.</p><a class="card-link" href="https://github.com/mikeperac-cyber/desktopflow.AI" target="_blank" rel="noopener">View project on GitHub ↗</a></article>
-        <article class="card secondary"><div class="tag-row"><span class="tag">Education</span><span class="tag">EdTech</span><span class="tag">React</span></div><h3>Learn with Archie</h3><p>An adaptive YKS preparation platform with a 1,027-topic curriculum, knowledge tracing, spaced repetition, offline sync, and a cost-conscious AI architecture.</p><a class="card-link" href="https://github.com/mikeperac-cyber/ejhan.learnwitharchie" target="_blank" rel="noopener">Explore the platform ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">Tauri</span><span class="tag">React</span></div><h3>FolioBoard</h3><p>A local-first infinite whiteboard for design, teaching, and workshops, with desktop packaging and collaborative tools.</p><a class="card-link" href="https://github.com/mikeperac-cyber/FolioBoard" target="_blank" rel="noopener">View project ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">Desktop</span><span class="tag">Privacy</span></div><h3>Cortex</h3><p>A fast Markdown knowledge vault with live indexing, backlinks, graph navigation, and optional AI features that work with your own key.</p><a class="card-link" href="https://github.com/mikeperac-cyber/cortex" target="_blank" rel="noopener">View project ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">Windows</span><span class="tag">C#</span></div><h3>WinSweep</h3><p>A safety-first Windows utility for disk cleanup, app removal, and machine maintenance, with review-before-delete safeguards.</p><a class="card-link" href="https://github.com/mikeperac-cyber/WinSweep" target="_blank" rel="noopener">View project ↗</a></article>
-        <article class="card featured"><div class="tag-row"><span class="tag">Flutter</span><span class="tag">Windows</span><span class="tag">Open source</span></div><h3>Clipps</h3><p>A private, offline-first clipboard history for Windows. Search, organize, pin, tag, and recover copied content without accounts, analytics, or cloud storage.</p><a class="card-link" href="https://github.com/mikeperac-cyber/Clipps-opensource-clipboard" target="_blank" rel="noopener">Download or view source ↗</a></article>
-      </div></section>
-      <section id="more-work"><div class="section-head"><div><span class="kicker">02 / More projects</span><h2>Different problems. Same care.</h2></div><p class="section-note">A broader selection of product experiments and applications. Project descriptions link to source so you can inspect implementation and current status.</p></div><div class="grid more-grid">
-        <article class="card third"><div class="tag-row"><span class="tag">AI</span><span class="tag">Electron</span><span class="tag">Local-first</span></div><h3>Waymark</h3><p>An offline Windows workspace for links, tools, tasks, notes, and plans, with opt-in AI actions across multiple providers and local data controls.</p><a class="card-link" href="https://github.com/mikeperac-cyber/Waymark" target="_blank" rel="noopener">View project ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">Health</span><span class="tag">Data literacy</span></div><h3>MedWise</h3><p>A Turkish-language medicine reference and dose-tracking project centered on readable explanations, provenance, privacy, and clearly disclosed data limitations.</p><a class="card-link" href="https://github.com/mikeperac-cyber/MedWise" target="_blank" rel="noopener">Read the project notes ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">EdTech</span><span class="tag">Next.js</span><span class="tag">Supabase</span></div><h3>Teacher OS</h3><p>A teaching workflow platform with distinct ESL and IELTS workspaces, learner portals, and database-enforced access boundaries.</p><a class="card-link" href="https://github.com/mikeperac-cyber/teacher-os" target="_blank" rel="noopener">View project ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">Student tools</span><span class="tag">Evidence-first</span></div><h3>PortfolioPath</h3><p>A bilingual student portfolio platform designed around real projects and dated evidence, with explicit safeguards against fabricated achievements.</p><a class="card-link" href="https://github.com/mikeperac-cyber/PortfolioPath" target="_blank" rel="noopener">Open project ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">B2B</span><span class="tag">Next.js</span><span class="tag">Supabase</span></div><h3>Textra</h3><p>A searchable textile sourcing directory connecting buyers and producers, with URL-driven filters, producer claims, and saved shortlist comparisons.</p><a class="card-link" href="https://github.com/mikeperac-cyber/textra-b2b" target="_blank" rel="noopener">View project ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">Flutter</span><span class="tag">Architecture</span></div><h3>ScholarHQ</h3><p>A simulated academic operations workspace with layered architecture, planning tools, knowledge management, and adaptive layouts.</p><a class="card-link" href="https://github.com/mikeperac-cyber/ScholarHQ" target="_blank" rel="noopener">View project ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">Learning analytics</span><span class="tag">Deterministic</span></div><h3>Net Sızıntısı</h3><p>An exam-result analysis tool built around a deterministic engine, explicit configuration provenance, and a compliance linter—not a placement predictor.</p><a class="card-link" href="https://github.com/mikeperac-cyber/netsizintisi" target="_blank" rel="noopener">View project ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">Finance</span><span class="tag">Local-first</span></div><h3>Equinox Ledger</h3><p>A multi-currency personal finance concept with life-hours budgeting, business/personal separation, and a keyboard-first transaction ledger.</p><a class="card-link" href="https://github.com/mikeperac-cyber/finance-ledger" target="_blank" rel="noopener">View project ↗</a></article>
-        <article class="card third"><div class="tag-row"><span class="tag">SaaS</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span></div><h3>Harbor</h3><p>A multi-tenant client portal concept for freelancers and small agencies, with tenant-scoped data access, private client links, and billing integration.</p><a class="card-link" href="https://github.com/mikeperac-cyber/HarborCRM" target="_blank" rel="noopener">View project ↗</a></article>
-      </div></section>
-      <section id="approach"><div class="about"><h2>How I build.</h2><div><p class="about-copy">I favor working software over promises. My process is grounded in clear interfaces, strong boundaries, privacy-aware architecture, and honest documentation of what a project can and cannot yet do.</p><div class="principles"><div class="principle"><b>Privacy by design</b><span>Prefer local data, explicit permissions, and minimal data movement.</span></div><div class="principle"><b>Systems thinking</b><span>Build reusable engines, explicit contracts, and maintainable boundaries.</span></div><div class="principle"><b>Safe defaults</b><span>Make destructive or autonomous actions bounded, visible, and reversible.</span></div></div></div></div></section>
+      <header class="hero">
+        <div>
+          <span class="eyebrow">Builder · Learner · Growing</span>
+          <h1>I make useful <em>things.</em></h1>
+          <p class="intro">I’m Mike, an independent developer creating thoughtful AI tools, private desktop apps, and education software. I’m still learning, still refining—and serious about building work that deserves to be remembered.</p>
+          <div class="hero-actions"><a class="button primary" href="#work">Explore my work ↓</a><a class="button secondary" href="#about">How I build</a></div>
+        </div>
+        <div class="portrait" aria-label="Build, learn, improve"><span class="orbit">HUMBLY<br>AMBITION</span></div>
+      </header>
+
+      <section id="work">
+        <div class="section-head"><div><span class="kicker">01 / Selected work</span><h2>Built to solve real problems.</h2></div><p class="section-note">A focused selection of products spanning AI, Windows, privacy, education, and personal productivity.</p></div>
+        <div class="grid">
+          <article class="card featured"><div><span class="number">01</span><div class="tag-row"><span class="tag">AI</span><span class="tag">Windows</span><span class="tag">Rust</span></div><h3>DeskFlow AI</h3><p class="card-copy">A keyboard-first Windows assistant for working with the computer, finding information, and connecting everyday actions—built around clarity and control.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/desktopflow.AI" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card lime"><div><span class="number">02</span><div class="tag-row"><span class="tag">Windows</span><span class="tag">PowerShell</span><span class="tag">.NET</span></div><h3>WinPulse Studio</h3><p class="card-copy">A transparent Windows control center with 100 audited scripts, dry-run previews, history, and a Microsoft Store release.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/WinPulseStudio" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card"><div><span class="number">03</span><div class="tag-row"><span class="tag">Education</span><span class="tag">React</span><span class="tag">AI</span></div><h3>Learn with Archie</h3><p class="card-copy">Adaptive YKS preparation with a 1,027-topic curriculum, practical question banks, and a cost-conscious AI tutoring pipeline.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/ejhan.learnwitharchie" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card pink"><div><span class="number">04</span><div class="tag-row"><span class="tag">Tauri</span><span class="tag">React</span><span class="tag">Local-first</span></div><h3>FolioBoard</h3><p class="card-copy">A local-first infinite whiteboard for design, lessons, and meetings—fast, private, and focused on the work in front of you.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/FolioBoard" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card"><div><span class="number">05</span><div class="tag-row"><span class="tag">Desktop</span><span class="tag">Privacy</span><span class="tag">Markdown</span></div><h3>Cortex</h3><p class="card-copy">A fast, local Markdown knowledge vault with plain files and live indexing. No cloud required.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/cortex" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card featured dark"><div><span class="number">06</span><div class="tag-row"><span class="tag">Flutter</span><span class="tag">Windows</span><span class="tag">Open source</span></div><h3>Clipps</h3><p class="card-copy">Fast, private clipboard history for Windows. Offline, searchable, and open source—with every copied item staying on the device.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/Clipps-opensource-clipboard" target="_blank" rel="noopener">View project ↗</a></article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head"><div><span class="kicker">02 / The larger picture</span><h2>Many experiments.<br>One direction.</h2></div><p class="section-note">A portfolio of products, prototypes, and deep explorations—because building broadly has taught me what worth finishing looks like.</p></div>
+        <div class="stats"><div class="stat"><strong>70+</strong><span>Public repositories & experiments</span></div><div class="stat"><strong>6</strong><span>Major product categories</span></div><div class="stat"><strong>100</strong><span>Audited scripts in WinPulse</span></div><div class="stat"><strong>1</strong><span>Goal: build things that matter</span></div></div>
+      </section>
+
+      <section>
+        <div class="section-head"><div><span class="kicker">03 / More projects</span><h2>Different problems. Same care.</h2></div><p class="section-note">Projects from classroom tools and medicine to finance, CRM, learning analytics, and local productivity.</p></div>
+        <div class="grid">
+          <article class="card pink"><div><span class="number">07</span><div class="tag-row"><span class="tag">Desktop</span><span class="tag">Local-first</span></div><h3>LifeAssistOS</h3><p class="card-copy">A calm Windows workspace connecting tasks, projects, goals, routines, notes, and documents.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/LifeAssistOS" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card"><div><span class="number">08</span><div class="tag-row"><span class="tag">Education</span><span class="tag">Offline</span></div><h3>ESL Teacher</h3><p class="card-copy">An offline desktop toolkit for lesson planning, learner records, assignments, and progress reporting.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/TeacherDesk" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card lime"><div><span class="number">09</span><div class="tag-row"><span class="tag">AI</span><span class="tag">Electron</span><span class="tag">Offline</span></div><h3>Waymark</h3><p class="card-copy">An offline Windows project companion for navigating files, tasks, and ideas without constant cloud dependence.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/Waymark" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card"><div><span class="number">10</span><div class="tag-row"><span class="tag">Health</span><span class="tag">Data literacy</span></div><h3>MedWise</h3><p class="card-copy">A Turkish-language medicine reference designed to make dosage and drug information easier to understand.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/MedWise" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card pink"><div><span class="number">11</span><div class="tag-row"><span class="tag">EdTech</span><span class="tag">Next.js</span><span class="tag">Supabase</span></div><h3>Teacher OS</h3><p class="card-copy">Separate private teaching workspaces for IELTS and ESL, with secure classroom records and careful access controls.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/teacher-os" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card"><div><span class="number">12</span><div class="tag-row"><span class="tag">Student tools</span><span class="tag">Portfolio</span></div><h3>PortfolioPath</h3><p class="card-copy">A bilingual evidence-first platform for student portfolios and long-term academic growth.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/PortfolioPath" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card lime"><div><span class="number">13</span><div class="tag-row"><span class="tag">B2B</span><span class="tag">Next.js</span><span class="tag">Supabase</span></div><h3>Textra</h3><p class="card-copy">A searchable textile sourcing directory built for practical B2B discovery and supplier relationships.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/textra-b2b" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card"><div><span class="number">14</span><div class="tag-row"><span class="tag">Flutter</span><span class="tag">Architecture</span></div><h3>ScholarHQ</h3><p class="card-copy">A simulated academic operations workspace for students, staff, documents, and institutional planning.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/ScholarHQ" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card dark"><div><span class="number">15</span><div class="tag-row"><span class="tag">Analytics</span><span class="tag">Deterministic</span></div><h3>Net Sızıntısı</h3><p class="card-copy">Exam-result analysis that turns difficult score patterns into understandable, actionable insight.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/netsizintisi" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card"><div><span class="number">16</span><div class="tag-row"><span class="tag">Finance</span><span class="tag">Local-first</span></div><h3>Equinox Ledger</h3><p class="card-copy">A multi-currency personal finance concept focused on clarity, ownership, and calm tracking.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/finance-ledger" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card pink"><div><span class="number">17</span><div class="tag-row"><span class="tag">SaaS</span><span class="tag">PostgreSQL</span></div><h3>Harbor</h3><p class="card-copy">A multi-tenant customer operations workspace for keeping relationships and follow-ups organized.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/HarborCRM" target="_blank" rel="noopener">View project ↗</a></article>
+          <article class="card lime"><div><span class="number">18</span><div class="tag-row"><span class="tag">Windows</span><span class="tag">C#</span><span class="tag">Safety-first</span></div><h3>WinSweep</h3><p class="card-copy">A considered Windows utility for disk cleanup, app removal, and system maintenance—with safety ahead of speed.</p></div><a class="card-link" href="https://github.com/mikeperac-cyber/WinSweep" target="_blank" rel="noopener">View project ↗</a></article>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="about"><h2>How I build.</h2><div class="principles">
+          <div class="principle"><strong>Start with the person</strong><p>Useful software begins with a real frustration, not a fashionable stack.</p></div>
+          <div class="principle"><strong>Keep data respected</strong><p>Local-first, transparent behavior, and meaningful privacy choices are defaults—not decorations.</p></div>
+          <div class="principle"><strong>Finish visibly</strong><p>I build working releases, document decisions, and improve the small details people actually touch.</p></div>
+          <div class="principle"><strong>Stay teachable</strong><p>Confidence is being willing to learn, accept a better idea, and ship the next iteration.</p></div>
+        </div></div>
+      </section>
     </main>
-    <footer><div class="foot"><span>© 2026 Mike Perac</span><div class="foot-links"><a href="https://github.com/mikeperac-cyber" target="_blank" rel="noopener">GitHub</a></div></div></footer>
   </div>
+
+  <section class="contact"><div class="wrap contact-inner"><div><span class="kicker">The next chapter</span><h2>Good work starts with a <em>small, honest step.</em></h2></div><a class="button" href="https://github.com/mikeperac-cyber" target="_blank" rel="noopener">Explore GitHub ↗</a></div></section>
+  <footer><div class="wrap foot"><span>© 2026 Mike Perac</span><span>Independent developer · AI · Desktop · Education</span></div></footer>
 </body>
 </html>
